@@ -23,7 +23,7 @@
     "solid-js": ">=1.9.17 <2"
   },
   "devDependencies": {
-    "@actions/expressions": "0.3.61",
+    "@actions/expressions": "0.3.62",
     "@cucumber/cucumber": "13.3.0",
     "@cucumber/gherkin": "43.0.0",
     "@cucumber/messages": "35.0.0",
